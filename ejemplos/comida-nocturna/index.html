@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamburguesas Media Luna · Página de ejemplo</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#0f0f14;--panel:#1a1a22;--borde:#2a2a35;--amar:#ffb321;--rojo:#ff5a3c;--txt:#f4f1ea;--gris:#a9a6b3;--wa:#1fa855}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--noche);color:var(--txt);line-height:1.5}
+a{color:inherit}
+.demo{background:var(--amar);color:#1a1300;text-align:center;font-size:13px;padding:8px 16px;font-weight:500}
+.cont{max-width:1000px;margin:0 auto;padding:0 20px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:"Archivo Black",sans-serif;font-size:22px;text-decoration:none}
+.logo span{color:var(--amar)}
+.estado{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--borde)}
+.estado i{width:9px;height:9px;border-radius:50%;background:var(--gris)}
+.estado.abierto i{background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+.hero{padding:44px 0 56px;position:relative}
+.luna{position:absolute;right:10px;top:20px;width:150px;height:150px;border-radius:50%;box-shadow:-26px 10px 0 0 var(--amar);opacity:.9}
+h1{font-family:"Archivo Black",sans-serif;font-size:clamp(46px,9vw,88px);line-height:.95;margin:16px 0;max-width:640px}
+h1 em{font-style:normal;color:var(--amar)}
+.hero p{color:var(--gris);font-size:18px;max-width:460px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:15px 24px;border-radius:14px;font-weight:700;text-decoration:none;font-size:15px}
+.btn-wa{background:var(--wa);color:#fff}.btn-am{background:var(--amar);color:#1a1300}
+section{padding:56px 0;border-top:1px solid var(--borde)}
+h2{font-family:"Archivo Black",sans-serif;font-size:clamp(30px,5vw,44px);margin:0 0 8px}
+.sub{color:var(--gris);margin:0 0 26px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.grupo{background:var(--panel);border:1px solid var(--borde);border-radius:20px;padding:22px}
+.grupo h3{margin:0 0 12px;color:var(--amar);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--borde)}
+.item:last-child{border:0}
+.item small{display:block;color:var(--gris);font-size:13px}
+.item b{color:var(--amar);white-space:nowrap}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.caja{background:var(--panel);border:1px solid var(--borde);border-radius:20px;padding:22px}
+.caja h3{margin:0 0 8px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--amar)}
+footer{text-align:center;color:var(--gris);font-size:13px;padding:30px 20px 100px}
+.flot{position:fixed;right:18px;bottom:18px;background:var(--wa);color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+@media(max-width:640px){.luna{width:70px;height:70px;top:-26px;right:24px;box-shadow:-14px 6px 0 0 var(--amar)}.hero{padding-top:60px}}
+</style>
+</head>
+<body>
+<div class="demo">Página de demostración · Hamburguesas Media Luna es un negocio ficticio · Precios de ejemplo</div>
+<div class="cont">
+  <header class="nav"><a class="logo" href="#">MEDIA <span>LUNA</span></a><span class="estado" id="estado"><i></i><span id="estado-txt">Horario: 19:00 a 1:00</span></span></header>
+  <div class="hero">
+    <div class="luna" aria-hidden="true"></div>
+    <div style="color:var(--amar);font-weight:700;letter-spacing:.16em;font-size:13px">HAMBURGUESAS Y HOT DOGS · DE NOCHE</div>
+    <h1>Antojo de noche, <em>resuelto.</em></h1>
+    <p>Hamburguesas al carbón y hot dogs preparados al momento. Pide por WhatsApp y pásalo a recoger sin esperar.</p>
+    <div class="btns"><a class="btn btn-wa" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20el%20ejemplo%20de%20comida%20nocturna%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD" target="_blank" rel="noopener">Pedir por WhatsApp</a><a class="btn btn-am" href="#menu">Ver menú</a></div>
+  </div>
+  <section id="menu">
+    <h2>Menú</h2>
+    <p class="sub">Precios de ejemplo en pesos mexicanos.</p>
+    <div class="menu">
+      <div class="grupo"><h3>Hamburguesas</h3>
+        <div class="item"><div>Sencilla<small>Carne al carbón, queso y verduras</small></div><b>$60</b></div>
+        <div class="item"><div>Doble<small>Doble carne y doble queso</small></div><b>$85</b></div>
+        <div class="item"><div>Hawaiana<small>Con piña y jamón</small></div><b>$75</b></div>
+      </div>
+      <div class="grupo"><h3>Hot dogs</h3>
+        <div class="item"><div>Sencillo<small>Salchicha, tocino y verduras</small></div><b>$30</b></div>
+        <div class="item"><div>Especial<small>Con queso y champiñones</small></div><b>$40</b></div>
+        <div class="item"><div>Orden de papas<small>Con queso o a la francesa</small></div><b>$40</b></div>
+      </div>
+    </div>
+  </section>
+  <section id="ubicacion">
+    <h2>Dónde estamos</h2>
+    <p class="sub">Búscanos también en Google Maps.</p>
+    <div class="info">
+      <div class="caja"><h3>Horario</h3>Martes a domingo<br>19:00 a 1:00</div>
+      <div class="caja"><h3>Ubicación</h3>Puebla, Pue. (dirección de ejemplo)</div>
+      <div class="caja"><h3>Pedidos</h3>Por WhatsApp para recoger</div>
+    </div>
+  </section>
+</div>
+<footer>Página de ejemplo hecha por <a href="../../">Santiago Cortés</a> · ¿Quieres una así para tu negocio? Escríbeme al 221 971 9914.</footer>
+<a class="flot" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20el%20ejemplo%20de%20comida%20nocturna%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+(function(){var d=new Date(),h=d.getHours(),dia=d.getDay();if(h<1)dia=(dia+6)%7;var ab=dia!==1&&(h>=19||h<1);
+var e=document.getElementById('estado');if(ab){e.classList.add('abierto');document.getElementById('estado-txt').textContent='Abierto ahora';}})();
+</script>
+</body>
+</html>

@@ -1,289 +1,353 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <!-- 1. CONFIGURACIÓN BÁSICA -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Santiago Cortes | Páginas web y contenido para negocios en Puebla</title>
-  <meta name="description" content="Páginas web sencillas, diseño de publicaciones y herramientas en Excel para negocios locales de Puebla.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santiago Cortés · Páginas web y redes para negocios en Puebla</title>
+<meta name="description" content="Páginas web profesionales y manejo de redes sociales para negocios locales en Puebla. Caso real, ejemplos y precios claros. WhatsApp 221 971 9914.">
+<meta property="og:title" content="Santiago Cortés · Páginas web para negocios en Puebla">
+<meta property="og:description" content="Páginas web profesionales y redes sociales para negocios locales. Precios claros y atención por WhatsApp.">
+<meta property="og:image" content="https://splua1312-blip.github.io/santiago-cortes/img/caso-bajo-el-arbol.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#0b1b33;--tinta-2:#14294a;--papel:#f6f3ee;--blanco:#fff;--oro:#b8892b;--oro-claro:#d9b45f;
+  --texto:#1d2433;--gris:#5b6475;--linea:#e4ded3;--wa:#1fa855;
+  --radio:22px;--sombra:0 24px 60px -24px rgba(11,27,51,.28);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--texto);background:var(--papel);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.cont{max-width:1140px;margin:0 auto;padding:0 24px}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--oro)}
+.kicker::before{content:"";width:28px;height:1.5px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--oro-claro);outline-offset:3px}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -10px rgba(31,168,85,.6)}
+.btn-oro{background:var(--oro);color:#fff}
+.btn-linea{border:1.5px solid currentColor}
+.btn svg{width:20px;height:20px;fill:currentColor}
 
-  <!-- 2. TIPOGRAFÍA para el texto (los títulos usan Georgia, que ya viene en todos los equipos) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+/* Navegación */
+header{position:sticky;top:0;z-index:20;background:rgba(246,243,238,.88);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{width:40px;height:40px;border-radius:50%;background:var(--tinta);color:var(--oro-claro);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:600;font-size:15px}
+.marca b{display:block;font-size:16px;line-height:1.1}
+.marca small{display:block;font-size:12px;color:var(--gris)}
+.nav nav{display:flex;align-items:center;gap:28px}
+.nav nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--gris)}
+.nav nav a:hover{color:var(--tinta)}
+.nav nav a.btn{color:#fff}
+.nav .btn{padding:11px 18px;font-size:14px}
 
-  <!-- 3. ESTILOS -->
-  <style>
-    /* Colores de tu marca */
-    :root {
-      --azul: #142848;
-      --azul-2: #223e68;
-      --dorado: #c9a227;
-      --crema: #f6f3ec;
-      --crema-2: #ebe5d8;
-      --texto: #1c2434;
-      --gris: #6e7684;
-      --blanco: #ffffff;
-      --whatsapp: #1fa855;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: "Inter", Arial, sans-serif; color: var(--texto); background: var(--crema); line-height: 1.6; }
-    a { color: inherit; }
-    .contenedor { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+/* Portada */
+.portada{padding:56px 0 88px}
+.portada .cont{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+h1{font-size:clamp(40px,5.6vw,68px);line-height:1.04;margin:18px 0 20px;color:var(--tinta)}
+h1 em{font-style:italic;color:var(--oro)}
+.lead{font-size:18.5px;color:var(--gris);max-width:520px;margin:0}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.acciones .btn-linea{color:var(--tinta)}
+.datos{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:36px;padding-top:26px;border-top:1px solid var(--linea);font-size:14px;color:var(--gris)}
+.datos span{display:inline-flex;align-items:center;gap:8px}
+.datos span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--oro)}
+.escena{position:relative;height:560px}
+.telefono{position:absolute;width:272px;padding:10px;border-radius:44px;background:#0a1222;box-shadow:var(--sombra)}
+.telefono img{width:100%;border-radius:35px;aspect-ratio:390/844;object-fit:cover;object-position:top}
+.escena .t1{right:8%;top:0;transform:rotate(3deg)}
+.escena .fondo{position:absolute;inset:60px 0 40px 12%;border-radius:32px;background:linear-gradient(150deg,var(--tinta),var(--tinta-2))}
+.escena .fondo::after{content:"";position:absolute;inset:0;border-radius:32px;background:radial-gradient(circle at 20% 20%,rgba(217,180,95,.28),transparent 55%)}
+.sello{position:absolute;left:0;bottom:56px;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:var(--sombra);max-width:230px}
+.sello small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+.sello b{display:block;font-family:Fraunces,serif;font-size:19px;color:var(--tinta);margin:4px 0 2px}
+.sello span{font-size:13px;color:var(--gris)}
 
-    /* Navegación */
-    header { position: sticky; top: 0; z-index: 10; background: var(--azul); }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-    .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--blanco); font-weight: 600; }
-    .monograma { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--dorado); color: var(--dorado);
-                 display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; font-weight: 700; font-size: 15px; }
-    .nav ul { display: flex; gap: 22px; list-style: none; }
-    .nav ul a { text-decoration: none; color: #c8d2e2; font-size: 15px; }
-    .nav ul a:hover { color: var(--dorado); }
+/* Secciones */
+section{padding:96px 0}
+.encabezado{max-width:640px;margin-bottom:48px}
+h2{font-size:clamp(32px,4.2vw,48px);line-height:1.1;margin:14px 0 14px;color:var(--tinta)}
+.encabezado p{color:var(--gris);font-size:17px;margin:0}
 
-    /* Portada */
-    .portada { background: var(--azul); color: var(--blanco); padding: 70px 0 90px; }
-    .etiqueta { color: var(--dorado); font-weight: 700; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
-    .portada h1 { font-size: clamp(34px, 6.5vw, 58px); line-height: 1.12; margin: 14px 0 18px; max-width: 760px; }
-    .portada p { color: #c8d2e2; font-size: 18px; max-width: 600px; }
-    .linea { width: 90px; height: 4px; background: var(--dorado); margin: 26px 0; border-radius: 2px; }
-    .botones { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
-    .boton { display: inline-block; padding: 14px 26px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px; }
-    .boton-dorado { background: var(--dorado); color: var(--azul); }
-    .boton-borde { border: 2px solid #c8d2e2; color: var(--blanco); }
-    .boton-whatsapp { background: var(--whatsapp); color: var(--blanco); }
+/* Casos */
+.casos{background:var(--blanco)}
+.caso-real{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:28px;overflow:hidden;background:var(--tinta);color:#e9edf4;box-shadow:var(--sombra)}
+.caso-real .visual{background:linear-gradient(160deg,#173a2a,#0e2219);display:grid;place-items:center;padding:44px 24px}
+.caso-real .visual .telefono{position:relative;width:250px}
+.caso-real .texto{padding:52px 52px 48px}
+.etq{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.etq-real{background:var(--oro);color:#fff}
+.etq-ej{background:#eef0f4;color:var(--gris)}
+.caso-real h3{font-family:Fraunces,serif;font-weight:600;font-size:36px;line-height:1.1;margin:18px 0 6px;color:#fff}
+.caso-real .giro{color:var(--oro-claro);font-size:15px;margin:0 0 22px}
+.caso-real p{margin:0 0 22px;color:#c9d1de}
+.lista{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}
+.lista li{display:flex;gap:12px;align-items:flex-start}
+.lista li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--oro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/13px no-repeat}
+.caso-real .btn-linea{color:#fff}
+.ejemplos{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.ejemplo{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;padding:28px;border-radius:24px;border:1px solid var(--linea);background:var(--papel)}
+.ejemplo .telefono{position:relative;width:170px;padding:7px;border-radius:30px}
+.ejemplo .telefono img{border-radius:24px}
+.ejemplo h3{font-family:Fraunces,serif;font-weight:600;font-size:25px;line-height:1.15;margin:14px 0 8px;color:var(--tinta)}
+.ejemplo p{margin:0 0 16px;color:var(--gris);font-size:15px}
+.enlace{font-weight:600;font-size:15px;color:var(--tinta);text-decoration:none;border-bottom:1.5px solid var(--oro);padding-bottom:2px}
+.nota{font-size:13px;color:var(--gris);margin-top:18px}
 
-    /* Secciones */
-    section { padding: 72px 0; }
-    h2 { font-size: clamp(28px, 5vw, 40px); color: var(--azul); margin-bottom: 10px; }
-    .subtitulo { color: var(--gris); margin-bottom: 36px; max-width: 640px; }
-    .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-    .tarjeta { background: var(--blanco); border-radius: 16px; padding: 28px; box-shadow: 0 4px 18px rgba(20, 40, 72, .07); }
-    .tarjeta h3 { color: var(--azul); font-size: 22px; margin: 14px 0 8px; }
-    .icono { width: 48px; height: 48px; border-radius: 12px; background: var(--crema); display: flex; align-items: center; justify-content: center; font-size: 24px; }
-    .tarjeta p { color: var(--gris); }
+/* Precios */
+.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:34px 30px;display:flex;flex-direction:column}
+.plan.destacado{background:var(--tinta);color:#e9edf4;border-color:var(--tinta);box-shadow:var(--sombra)}
+.plan .nombre{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+.plan.destacado .nombre{color:var(--oro-claro)}
+.plan h3{font-family:Fraunces,serif;font-weight:600;font-size:26px;margin:10px 0 18px;color:var(--tinta)}
+.plan.destacado h3{color:#fff}
+.monto{font-family:Fraunces,serif;font-size:52px;font-weight:600;line-height:1;color:var(--tinta)}
+.plan.destacado .monto{color:#fff}
+.monto small{font-family:Inter,sans-serif;font-size:15px;font-weight:500;color:var(--gris)}
+.plan.destacado .monto small,.plan.destacado .det{color:#aab5c7}
+.det{font-size:13.5px;color:var(--gris);margin:10px 0 24px;min-height:42px}
+.plan ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:11px;font-size:15px}
+.plan li{display:flex;gap:10px}
+.plan li::before{content:"✓";color:var(--oro);font-weight:700}
+.plan.destacado li::before{color:var(--oro-claro)}
+.plan .btn{margin-top:auto}
+.plan .btn-linea{color:var(--tinta)}
+.plan.destacado .btn-oro{background:var(--oro-claro);color:var(--tinta)}
+.adicional{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.adicional div{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.adicional b{display:block;color:var(--tinta)}
+.adicional span{font-size:14px;color:var(--gris)}
+.adicional strong{font-family:Fraunces,serif;font-size:24px;color:var(--tinta);white-space:nowrap}
 
-    /* Ejemplo */
-    .fondo-azul { background: var(--azul); color: var(--blanco); }
-    .fondo-azul h2 { color: var(--blanco); }
-    .fondo-azul .subtitulo { color: #c8d2e2; }
-    .ejemplo { display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; align-items: center; }
-    .maqueta { background: var(--azul-2); border-radius: 18px; padding: 18px; }
-    .pantalla { background: #3b2416; border-radius: 12px; padding: 28px 22px; color: #f7f1e8; }
-    .pantalla small { color: #c8873a; font-weight: 700; letter-spacing: .1em; font-size: 11px; }
-    .pantalla strong { display: block; font-family: Georgia, serif; font-size: 26px; line-height: 1.2; margin: 8px 0 12px; }
-    .pantalla span { display: inline-block; background: #c8873a; color: #fff; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 600; }
+/* Contacto */
+.contacto{background:var(--tinta);color:#e9edf4}
+.contacto .cont{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.contacto h2{color:#fff}
+.contacto p{color:#aab5c7;font-size:17px;margin:0 0 30px}
+.canales{display:grid;gap:14px}
+.canal{display:flex;align-items:center;gap:16px;padding:18px 22px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);text-decoration:none;transition:background .15s ease}
+.canal:hover{background:rgba(255,255,255,.1)}
+.canal .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+.canal .ic svg{width:22px;height:22px;fill:#fff}
+.canal small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8e9bb1}
+.canal b{display:block;font-size:17px;color:#fff}
+footer{background:#08142a;color:#7f8ba0;font-size:13.5px;padding:26px 0}
+footer .cont{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flotante{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.35)}
+.flotante svg{width:30px;height:30px;fill:#fff}
 
-    /* Planes */
-    .plan { position: relative; }
-    .plan.destacado { background: var(--azul); color: var(--blanco); }
-    .plan.destacado h3 { color: var(--blanco); }
-    .plan.destacado p, .plan.destacado li { color: #c8d2e2; }
-    .insignia { display: inline-block; background: var(--dorado); color: var(--azul); font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px; letter-spacing: .04em; }
-    .precio { font-family: Georgia, serif; font-size: 46px; font-weight: 700; color: var(--dorado); line-height: 1; margin: 14px 0 4px; }
-    .precio small { font-family: "Inter", Arial, sans-serif; font-size: 15px; font-weight: 500; color: var(--gris); }
-    .plan.destacado .precio small { color: #c8d2e2; }
-    .tachado { text-decoration: line-through; color: var(--gris); font-size: 14px; }
-    .plan ul { list-style: none; margin-top: 18px; }
-    .plan li { padding: 7px 0 7px 28px; position: relative; color: var(--texto); }
-    .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--dorado); font-weight: 700; }
-    .extras { margin-top: 24px; color: var(--gris); font-size: 15px; }
-
-    /* Recursos gratis */
-    .recurso { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
-    .enlace { color: var(--azul); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--dorado); align-self: flex-start; }
-
-    /* Sobre mí */
-    .sobre { display: grid; grid-template-columns: 180px 1fr; gap: 34px; align-items: center; }
-    .foto { width: 180px; height: 180px; border-radius: 50%; background: var(--azul); border: 6px solid var(--dorado);
-            display: flex; align-items: center; justify-content: center; color: var(--dorado); font-family: Georgia, serif; font-size: 64px; font-weight: 700; }
-
-    /* Contacto */
-    .contacto { text-align: center; }
-    .contacto .botones { justify-content: center; }
-    footer { background: #0d1c33; color: #8e9ab0; text-align: center; padding: 24px 20px; font-size: 14px; }
-
-    /* Botón flotante de WhatsApp */
-    .flotante { position: fixed; right: 18px; bottom: 18px; width: 58px; height: 58px; border-radius: 50%; background: var(--whatsapp);
-                display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); z-index: 20; }
-    .flotante svg { width: 30px; height: 30px; fill: var(--blanco); }
-
-    /* 4. AJUSTES PARA CELULAR */
-    @media (max-width: 760px) {
-      .nav ul { display: none; }
-      .ejemplo, .sobre { grid-template-columns: 1fr; }
-      .foto { width: 130px; height: 130px; font-size: 46px; }
-      section { padding: 56px 0; }
-    }
-  </style>
+@media (max-width:980px){
+  .portada .cont,.contacto .cont{grid-template-columns:1fr;gap:40px}
+  .escena{height:500px;max-width:460px;margin:0 auto;width:100%}
+  .caso-real{grid-template-columns:1fr}
+  .caso-real .texto{padding:36px 28px}
+  .ejemplos,.planes,.adicional{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .nav nav a:not(.btn){display:none}
+  .portada{padding:28px 0 64px}
+  section{padding:72px 0}
+  .escena{height:450px}
+  .escena .t1{width:230px;right:4%}
+  .sello{bottom:28px}
+  .ejemplo{grid-template-columns:110px 1fr;gap:18px;padding:20px}
+  .ejemplo .telefono{width:110px;border-radius:22px;padding:5px}
+  .ejemplo .telefono img{border-radius:18px}
+  .ejemplo h3{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 
-  <!-- NAVEGACIÓN -->
-  <header>
-    <div class="contenedor nav">
-      <a class="marca" href="#inicio"><span class="monograma">SC</span> Santiago Cortes</a>
-      <ul>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#planes">Planes</a></li>
-        <li><a href="#recursos">Recursos gratis</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </div>
-  </header>
+<header>
+  <div class="cont nav">
+    <a class="marca" href="#inicio" aria-label="Santiago Cortés, inicio">
+      <span class="mono">SC</span>
+      <span><b>Santiago Cortés</b><small>Páginas web · Puebla</small></span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#casos">Casos</a>
+      <a href="#precios">Precios</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-wa" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Cotizar</a>
+    </nav>
+  </div>
+</header>
 
-  <!-- PORTADA -->
-  <section class="portada" id="inicio">
-    <div class="contenedor">
-      <span class="etiqueta">Puebla · Negocios locales</span>
-      <h1>Ayudo a negocios de Puebla a que más clientes los encuentren</h1>
-      <p>Páginas web sencillas, diseño de publicaciones para redes y herramientas en Excel, a precios accesibles para negocios que van empezando.</p>
-      <div class="linea"></div>
-      <div class="botones">
-        <a class="boton boton-dorado" href="#planes">Ver planes</a>
-        <a class="boton boton-borde" href="#ejemplo">Ver un ejemplo</a>
+<main>
+<section class="portada" id="inicio">
+  <div class="cont">
+    <div>
+      <span class="kicker">Páginas web y redes · Puebla</span>
+      <h1 class="serif">Que tus clientes te <em>encuentren</em> y te escriban.</h1>
+      <p class="lead">Diseño páginas web profesionales y manejo redes sociales para negocios locales. Tu menú o catálogo, tus precios, tu horario y un botón directo a tu WhatsApp, en un solo enlace.</p>
+      <div class="acciones">
+        <a class="btn btn-wa" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+          Cotizar por WhatsApp
+        </a>
+        <a class="btn btn-linea" href="#casos">Ver casos</a>
+      </div>
+      <div class="datos">
+        <span>Diseño adaptado a celular</span>
+        <span>Pago 50/50</span>
+        <span>Atención directa por WhatsApp</span>
       </div>
     </div>
-  </section>
+    <div class="escena" aria-hidden="true">
+      <div class="fondo"></div>
+      <div class="telefono t1"><img src="img/caso-bajo-el-arbol.jpg" alt="" width="390" height="844"></div>
+      <div class="sello"><small>Caso real</small><b>Bajo el Árbol</b><span>Panadería y café en Xilotzingo</span></div>
+    </div>
+  </div>
+</section>
 
-  <!-- SERVICIOS -->
-  <section id="servicios">
-    <div class="contenedor">
-      <h2>¿En qué te puedo ayudar?</h2>
-      <p class="subtitulo">Servicios pensados para negocios pequeños: claros, rápidos y sin complicaciones.</p>
-      <div class="rejilla">
-        <div class="tarjeta">
-          <div class="icono">💻</div>
-          <h3>Página web para tu negocio</h3>
-          <p>Tu menú o servicios, horario, ubicación con mapa y botón de WhatsApp, en una página que se ve bien en el celular.</p>
+<section class="casos" id="casos">
+  <div class="cont">
+    <div class="encabezado">
+      <span class="kicker">Casos</span>
+      <h2 class="serif">Un cliente real y dos ejemplos de lo que puedo hacer por ti</h2>
+      <p>Cada página se diseña para el giro del negocio: lo que tu cliente necesita ver para decidirse y escribirte.</p>
+    </div>
+
+    <article class="caso-real">
+      <div class="visual">
+        <div class="telefono"><img src="img/caso-bajo-el-arbol.jpg" alt="Página web de Bajo el Árbol vista en un celular" width="390" height="844"></div>
+      </div>
+      <div class="texto">
+        <span class="etq etq-real">Caso real · Cliente</span>
+        <h3>Bajo el Árbol</h3>
+        <p class="giro">Panadería, café y desayunos · Infonavit San José Xilotzingo, Puebla</p>
+        <p>Un negocio con productos de calidad que necesitaba darse a conocer en su colonia. Le diseñé su página y llevo su publicidad en redes sociales.</p>
+        <ul class="lista">
+          <li>Página web con la carta completa de desayunos, bebidas y pan</li>
+          <li>Pedidos armados desde la página y enviados por WhatsApp</li>
+          <li>Horario, ubicación y opiniones de Google a la vista</li>
+          <li>Contenido y publicidad en redes sociales</li>
+        </ul>
+        <a class="btn btn-linea" href="https://splua1312-blip.github.io/bajo-el-arbol/" target="_blank" rel="noopener">Ver la página en vivo</a>
+      </div>
+    </article>
+
+    <div class="ejemplos">
+      <article class="ejemplo">
+        <div class="telefono"><img src="img/caso-boutique.jpg" alt="Página de ejemplo de una boutique vista en un celular" width="390" height="844"></div>
+        <div>
+          <span class="etq etq-ej">Ejemplo</span>
+          <h3>Boutique de ropa</h3>
+          <p>Colección con precios, cómo apartar por WhatsApp, horario y ubicación.</p>
+          <a class="enlace" href="ejemplos/boutique/" target="_blank" rel="noopener">Ver ejemplo →</a>
         </div>
-        <div class="tarjeta">
-          <div class="icono">📱</div>
-          <h3>Diseño de publicaciones</h3>
-          <p>Carruseles, promociones e imágenes para Instagram, Facebook y TikTok, con un estilo constante para tu marca.</p>
+      </article>
+      <article class="ejemplo">
+        <div class="telefono"><img src="img/caso-comida-nocturna.jpg" alt="Página de ejemplo de un puesto de comida nocturno vista en un celular" width="390" height="844"></div>
+        <div>
+          <span class="etq etq-ej">Ejemplo</span>
+          <h3>Comida de noche</h3>
+          <p>Menú con precios, aviso de “Abierto ahora” y pedidos para recoger por WhatsApp.</p>
+          <a class="enlace" href="ejemplos/comida-nocturna/" target="_blank" rel="noopener">Ver ejemplo →</a>
         </div>
-        <div class="tarjeta">
-          <div class="icono">📊</div>
-          <h3>Herramientas en Excel</h3>
-          <p>Calculadoras de costos, control de ventas e inventario, hechas a la medida y fáciles de usar.</p>
-        </div>
+      </article>
+    </div>
+    <p class="nota">Los ejemplos son negocios ficticios creados como muestra, con precios de ejemplo.</p>
+  </div>
+</section>
+
+<section id="precios">
+  <div class="cont">
+    <div class="encabezado">
+      <span class="kicker">Precios</span>
+      <h2 class="serif">Precios claros, sin letras chiquitas</h2>
+      <p>Precios en pesos mexicanos. Antes de empezar te muestro una propuesta de cómo quedaría tu página.</p>
+    </div>
+    <div class="planes">
+      <div class="plan">
+        <span class="nombre">Pago único</span>
+        <h3>Plan Único</h3>
+        <div class="monto">$900</div>
+        <div class="det">Precio de lanzamiento para los primeros 3 negocios. Precio regular: $1,500.</div>
+        <ul>
+          <li>Página de una sección, adaptada a celular</li>
+          <li>Menú o servicios con precios</li>
+          <li>Horario, mapa y botón de WhatsApp</li>
+          <li>Publicada en internet + 1 ronda de cambios</li>
+          <li>Pago 50/50: $450 al iniciar y $450 al entregar</li>
+        </ul>
+        <a class="btn btn-linea" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20me%20interesa%20el%20Plan%20%C3%9Anico" target="_blank" rel="noopener">Quiero este plan</a>
+      </div>
+      <div class="plan destacado">
+        <span class="nombre">Sin pago inicial</span>
+        <h3>Plan Mensual</h3>
+        <div class="monto">$250 <small>al mes</small></div>
+        <div class="det">Plazo mínimo de 3 meses.</div>
+        <ul>
+          <li>Todo lo del Plan Único</li>
+          <li>Cambios de menú, precios y horario cada mes</li>
+          <li>Soporte por WhatsApp</li>
+        </ul>
+        <a class="btn btn-oro" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20me%20interesa%20el%20Plan%20Mensual" target="_blank" rel="noopener">Quiero este plan</a>
+      </div>
+      <div class="plan">
+        <span class="nombre">A la medida</span>
+        <h3>Redes sociales</h3>
+        <div class="monto" style="font-size:38px">Cotización</div>
+        <div class="det">Según tu negocio y la frecuencia de publicaciones.</div>
+        <ul>
+          <li>Diseño de publicaciones y carruseles</li>
+          <li>Estilo constante para tu marca</li>
+          <li>Instagram, Facebook y TikTok</li>
+        </ul>
+        <a class="btn btn-linea" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20quiero%20cotizar%20el%20manejo%20de%20mis%20redes" target="_blank" rel="noopener">Cotizar</a>
       </div>
     </div>
-  </section>
-
-  <!-- EJEMPLO -->
-  <section class="fondo-azul" id="ejemplo">
-    <div class="contenedor ejemplo">
-      <div>
-        <span class="etiqueta">Ejemplo de trabajo</span>
-        <h2>Así puede verse la página de tu negocio</h2>
-        <p class="subtitulo">Hice esta página de demostración para una cafetería ficticia. Ábrela en tu celular: tiene menú, horario, mapa y botón para pedir por WhatsApp.</p>
-        <a class="boton boton-dorado" href="https://splua1312-blip.github.io/cafe-ejemplo/" target="_blank" rel="noopener">Ver la página de ejemplo</a>
-      </div>
-      <div class="maqueta" aria-hidden="true">
-        <div class="pantalla">
-          <small>CAFETERÍA DE BARRIO · PUEBLA</small>
-          <strong>El café de tu colonia, hecho con calma</strong>
-          <span>Pedir por WhatsApp</span>
-        </div>
-      </div>
+    <div class="adicional">
+      <div><span><b>Ficha de Google Maps mejorada</b><span>Fotos, horario y descripción</span></span><strong>$300</strong></div>
+      <div><span><b>Dominio propio</b><span>Ej. tunegocio.com · costo anual del registro</span></span><strong style="font-size:16px;font-family:Inter,sans-serif">Lo paga el negocio</strong></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- PLANES -->
-  <section id="planes">
-    <div class="contenedor">
-      <h2>Planes para páginas web</h2>
-      <p class="subtitulo">Precios de lanzamiento mientras armo mi portafolio. Sin letras chiquitas.</p>
-      <div class="rejilla">
-        <div class="tarjeta plan">
-          <span class="insignia">LANZAMIENTO · PRIMEROS 3 NEGOCIOS</span>
-          <h3>Plan Único</h3>
-          <div class="precio">$900 <small>pago único</small></div>
-          <div class="tachado">Precio regular $1,500</div>
-          <ul>
-            <li>Página de una sección, adaptada a celular</li>
-            <li>Menú o servicios con precios</li>
-            <li>Horario, mapa y botón de WhatsApp</li>
-            <li>Publicada en internet + 1 ronda de cambios</li>
-            <li>Pago 50/50: $450 al iniciar y $450 al entregar</li>
-          </ul>
-        </div>
-        <div class="tarjeta plan destacado">
-          <span class="insignia">SIN PAGO INICIAL</span>
-          <h3>Plan Mensual</h3>
-          <div class="precio">$250 <small>al mes</small></div>
-          <div class="tachado" style="visibility:hidden">.</div>
-          <ul>
-            <li>Todo lo del Plan Único</li>
-            <li>Cambios de menú, precios y horario cada mes</li>
-            <li>Soporte por WhatsApp</li>
-            <li>Plazo mínimo de 3 meses</li>
-          </ul>
-        </div>
-      </div>
-      <p class="extras"><strong>Extras:</strong> ficha de Google Maps mejorada (fotos, horario y descripción) por $300. Dominio propio (ej. tunegocio.com): lo paga el negocio según el costo anual del registro. Plan Único: 50 % al iniciar y 50 % al entregar.</p>
+<section class="contacto" id="contacto">
+  <div class="cont">
+    <div>
+      <span class="kicker">Contacto</span>
+      <h2 class="serif">¿Platicamos de tu negocio?</h2>
+      <p>Escríbeme y te muestro cómo podría quedar tu página, sin compromiso.</p>
+      <a class="btn btn-wa" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Escribir por WhatsApp</a>
     </div>
-  </section>
-
-  <!-- RECURSOS GRATIS -->
-  <section class="fondo-claro" id="recursos" style="background: var(--crema-2);">
-    <div class="contenedor">
-      <h2>Recursos gratis</h2>
-      <p class="subtitulo">También comparto contenido de comercio exterior y logística, explicado simple.</p>
-      <div class="rejilla">
-        <div class="tarjeta recurso">
-          <div>
-            <div class="icono">🚢</div>
-            <h3>Calculadora de costos de importación</h3>
-            <p>Excel gratis para saber el costo real por pieza, tu margen y el precio que necesitas antes de comprar. Incluye tabla de Incoterms.</p>
-          </div>
-          <a class="enlace" href="https://drive.google.com/file/d/1gkutOXm62DGgloyXVPmVRpwMfzmnNLnb/view?usp=sharing" target="_blank" rel="noopener">Descargar calculadora →</a>
-        </div>
-        <div class="tarjeta recurso">
-          <div>
-            <div class="icono">📸</div>
-            <h3>Contenido en Instagram</h3>
-            <p>Ejemplos de páginas terminadas, consejos para negocios y avances de proyectos. Sígueme en @santiagocortes.web.</p>
-          </div>
-          <a class="enlace" href="https://www.instagram.com/santiagocortes.web/" target="_blank" rel="noopener">Ver Instagram →</a>
-        </div>
-      </div>
+    <div class="canales">
+      <a class="canal" href="tel:+522219719914">
+        <span class="ic" style="background:#2b3d5c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span>
+        <span><small>Teléfono</small><b>221 971 9914</b></span>
+      </a>
+      <a class="canal" href="https://wa.me/522219719914" target="_blank" rel="noopener">
+        <span class="ic" style="background:var(--wa)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></span>
+        <span><small>WhatsApp</small><b>221 971 9914</b></span>
+      </a>
+      <a class="canal" href="https://www.instagram.com/santiagocortes.web/" target="_blank" rel="noopener">
+        <span class="ic" style="background:linear-gradient(135deg,#f9a03f,#e1306c 50%,#833ab4)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1 6.4 2.2 5 2.5 3.8 3.7S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.1-8zm-2 9.9a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.4 16.6 4.5 13.6 4.5 12s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.8-1.8C8 3.8 11 3.9 12 3.9s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.9s.1 4.6-.4 5.9z"/></svg></span>
+        <span><small>Instagram</small><b>@santiagocortes.web</b></span>
+      </a>
     </div>
-  </section>
+  </div>
+</section>
+</main>
 
-  <!-- SOBRE MÍ -->
-  <section id="sobre-mi">
-    <div class="contenedor sobre">
-      <div class="foto" aria-hidden="true">SC</div>
-      <div>
-        <h2>Sobre mí</h2>
-        <p class="subtitulo" style="margin-bottom:12px">Soy Santiago Cortes, estudiante de Comercio y Logística Internacional en Puebla.</p>
-        <p>Estoy empezando a ayudar a negocios de mi zona a tener presencia en internet. Como voy comenzando, mis precios son accesibles y trabajo de cerca contigo: te explico todo y respondo por WhatsApp.</p>
-      </div>
-    </div>
-  </section>
+<footer>
+  <div class="cont"><span>© 2026 Santiago Cortés · Puebla, México</span><span>WhatsApp 221 971 9914 · @santiagocortes.web</span></div>
+</footer>
 
-  <!-- CONTACTO -->
-  <section class="fondo-azul contacto" id="contacto">
-    <div class="contenedor">
-      <h2>¿Platicamos sobre tu negocio?</h2>
-      <p class="subtitulo" style="margin: 0 auto 10px;">Escríbeme y te muestro cómo podría quedar tu página, sin compromiso.</p>
-      <div class="botones">
-        <!-- Tu número de WhatsApp va después de wa.me/ -->
-        <a class="boton boton-whatsapp" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
-      </div>
-    </div>
-  </section>
-
-  <footer>© 2026 Santiago Cortes · Puebla, México</footer>
-
-  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
-  <a class="flotante" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
-  </a>
+<a class="flotante" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+</a>
 
 </body>
 </html>

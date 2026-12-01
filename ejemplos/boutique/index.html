@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique Alba · Página de ejemplo</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#2a2320;--crema:#faf6f1;--arena:#efe6dc;--rosa:#c98f84;--rosa-osc:#a86d62;--gris:#6f655f;--wa:#1fa855}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--crema);line-height:1.55}
+a{color:inherit}
+.demo{background:var(--tinta);color:#f3ebe3;text-align:center;font-size:13px;padding:8px 16px}
+.demo a{color:#f0c9bf}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1080px;margin:0 auto}
+.logo{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:700;letter-spacing:.04em;text-decoration:none}
+.nav nav a{font-size:14px;text-decoration:none;margin-left:18px;color:var(--gris)}
+.hero{max-width:1080px;margin:0 auto;padding:40px 22px 56px;display:grid;gap:36px;grid-template-columns:1.1fr .9fr;align-items:center}
+.eti{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rosa-osc);font-weight:600}
+h1{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,7vw,72px);line-height:1;margin:14px 0 18px;font-weight:600}
+.hero p{color:var(--gris);font-size:18px;max-width:440px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn-osc{background:var(--tinta);color:#fff}.btn-borde{border:1.5px solid var(--tinta)}
+.collage{position:relative;height:420px}
+.pieza{position:absolute;border-radius:22px;box-shadow:0 18px 40px rgba(42,35,32,.14)}
+.p1{inset:0 30% 34% 0;background:linear-gradient(160deg,#e9d3c7,#c98f84)}
+.p2{inset:28% 0 0 42%;background:linear-gradient(160deg,#3b302b,#6b574d)}
+.p3{left:8%;bottom:0;width:38%;height:30%;background:var(--arena)}
+.pieza span{position:absolute;left:18px;top:16px;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;color:#fff}
+.p3 span{color:var(--tinta)}
+section{padding:64px 22px}
+.cont{max-width:1080px;margin:0 auto}
+h2{font-family:"Cormorant Garamond",serif;font-size:clamp(34px,5vw,48px);margin:8px 0 10px;font-weight:600;line-height:1.05}
+.sub{color:var(--gris);margin:0 0 32px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.cat{background:#fff;border-radius:20px;overflow:hidden;border:1px solid #eadfd4}
+.cat .img{height:200px}
+.cat div.txt{padding:18px 20px 22px}
+.cat h3{font-family:"Cormorant Garamond",serif;font-size:26px;margin:0 0 6px}
+.precio{color:var(--rosa-osc);font-weight:600}
+.cat a{display:inline-block;margin-top:12px;font-size:14px;font-weight:600}
+.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:p}
+.paso{background:var(--arena);border-radius:20px;padding:24px}
+.paso b{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--rosa-osc);display:block;line-height:1}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.caja{background:#fff;border:1px solid #eadfd4;border-radius:20px;padding:24px}
+.caja h3{margin:0 0 8px;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--rosa-osc)}
+footer{text-align:center;font-size:13px;color:var(--gris);padding:30px 22px 90px}
+.flot{position:fixed;right:18px;bottom:18px;background:var(--wa);color:#fff;border-radius:999px;padding:14px 20px;font-weight:600;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:20px}.collage{height:300px}.nav nav{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">Página de demostración · Boutique Alba es un negocio ficticio · Precios de ejemplo · <a href="../../">Hecha por Santiago Cortés</a></div>
+<header class="nav"><a class="logo" href="#">ALBA</a><nav><a href="#coleccion">Colección</a><a href="#apartar">Cómo apartar</a><a href="#visitanos">Visítanos</a></nav></header>
+<div class="hero">
+  <div>
+    <div class="eti">Boutique · Puebla</div>
+    <h1>Ropa que te hace sentir tú</h1>
+    <p>Vestidos, blusas y accesorios seleccionados cada semana. Mira lo nuevo y aparta tu pieza por WhatsApp.</p>
+    <div class="btns"><a class="btn btn-osc" href="#coleccion">Ver colección</a><a class="btn btn-borde" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20el%20ejemplo%20de%20boutique%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD" target="_blank" rel="noopener">Apartar por WhatsApp</a></div>
+  </div>
+  <div class="collage" aria-hidden="true">
+    <div class="pieza p1"><span>Nueva temporada</span></div>
+    <div class="pieza p2"><span>Noche</span></div>
+    <div class="pieza p3"><span>Accesorios</span></div>
+  </div>
+</div>
+<section id="coleccion" style="background:#fff">
+  <div class="cont">
+    <div class="eti">Colección</div>
+    <h2>Lo nuevo de la semana</h2>
+    <p class="sub">Tallas y colores sujetos a disponibilidad. Precios de ejemplo en pesos mexicanos.</p>
+    <div class="cats">
+      <div class="cat"><div class="img" style="background:linear-gradient(160deg,#f1ddd3,#d9a99d)"></div><div class="txt"><h3>Vestidos</h3><div class="precio">Desde $450</div><a href="#apartar">Apartar →</a></div></div>
+      <div class="cat"><div class="img" style="background:linear-gradient(160deg,#ece4d8,#bfae98)"></div><div class="txt"><h3>Blusas</h3><div class="precio">Desde $280</div><a href="#apartar">Apartar →</a></div></div>
+      <div class="cat"><div class="img" style="background:linear-gradient(160deg,#4a3c35,#8a7365)"></div><div class="txt"><h3>Pantalones y faldas</h3><div class="precio">Desde $350</div><a href="#apartar">Apartar →</a></div></div>
+      <div class="cat"><div class="img" style="background:linear-gradient(160deg,#f5ece2,#e3cdb8)"></div><div class="txt"><h3>Accesorios</h3><div class="precio">Desde $120</div><a href="#apartar">Apartar →</a></div></div>
+    </div>
+  </div>
+</section>
+<section id="apartar">
+  <div class="cont">
+    <div class="eti">Cómo apartar</div>
+    <h2>Aparta en tres pasos</h2>
+    <p class="sub">Sin filas y sin perder la pieza que te gustó.</p>
+    <div class="pasos">
+      <div class="paso"><b>1</b>Elige la prenda y tu talla.</div>
+      <div class="paso"><b>2</b>Escríbenos por WhatsApp con una foto o el nombre.</div>
+      <div class="paso"><b>3</b>Pasa a la tienda o pide envío local.</div>
+    </div>
+  </div>
+</section>
+<section id="visitanos" style="background:#fff">
+  <div class="cont">
+    <div class="eti">Visítanos</div>
+    <h2>Te esperamos</h2>
+    <div class="info">
+      <div class="caja"><h3>Horario</h3>Lunes a sábado: 11:00 a 20:00<br>Domingo: 11:00 a 16:00</div>
+      <div class="caja"><h3>Ubicación</h3>Puebla, Pue. (dirección de ejemplo)</div>
+      <div class="caja"><h3>Redes</h3>Instagram y Facebook de la boutique</div>
+    </div>
+  </div>
+</section>
+<footer>Página de ejemplo hecha por <a href="../../">Santiago Cortés</a> · ¿Quieres una así para tu negocio? Escríbeme al 221 971 9914.</footer>
+<a class="flot" href="https://wa.me/522219719914?text=Hola%20Santiago%2C%20vi%20el%20ejemplo%20de%20boutique%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
