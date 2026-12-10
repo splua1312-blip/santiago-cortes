@@ -461,7 +461,7 @@
       const pie = $('#pie');
       pie.replaceChildren();
       if (datos.mostrarMarca) {
-        const saludo = 'Hola ' + P.PROVEEDOR.nombre.split(' ')[0] + ', vi el menú digital de ' + (datos.nombre || 'un negocio') + ' y quiero uno para mi negocio.';
+        const saludo = 'Hola, vi el menú digital de ' + (datos.nombre || 'un negocio') + ' y quiero uno para mi negocio.';
         pie.append(
           el('p', { text: 'Menú digital hecho por ' + P.PROVEEDOR.nombre }),
           el('a', {
