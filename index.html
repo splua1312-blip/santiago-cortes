@@ -3,351 +3,414 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Negocio Inteligente Puebla · Páginas web y redes para negocios en Puebla</title>
-<meta name="description" content="Páginas web profesionales y manejo de redes sociales para negocios locales en Puebla. Caso real, ejemplos y precios claros. WhatsApp 222 954 9368.">
-<meta property="og:title" content="Negocio Inteligente Puebla · Páginas web para negocios en Puebla">
-<meta property="og:description" content="Páginas web profesionales y redes sociales para negocios locales. Precios claros y atención por WhatsApp.">
-<meta property="og:image" content="https://splua1312-blip.github.io/santiago-cortes/img/caso-bajo-el-arbol.jpg">
+<title>Negocio Inteligente Puebla · Páginas web para negocios en Puebla</title>
+<meta name="description" content="Página web, ficha de Google y WhatsApp Business para negocios locales en Puebla, desde $450 al mes. Atención personal por WhatsApp: 222 954 9368.">
+<meta property="og:title" content="Negocio Inteligente Puebla · Que lo encuentren. Que le escriban. Que le compren.">
+<meta property="og:description" content="Página web, ficha de Google y WhatsApp Business para negocios locales en Puebla, desde $450 al mes.">
+<meta property="og:image" content="https://splua1312-blip.github.io/santiago-cortes/img/cliente-bajo-el-arbol.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#031834">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&amp;family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet">
 <style>
-:root{
-  --tinta:#0b1b33;--tinta-2:#14294a;--papel:#f6f3ee;--blanco:#fff;--oro:#b8892b;--oro-claro:#d9b45f;
-  --texto:#1d2433;--gris:#5b6475;--linea:#e4ded3;--wa:#1fa855;
-  --radio:22px;--sombra:0 24px 60px -24px rgba(11,27,51,.28);
-}
-*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--texto);background:var(--papel);line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-.cont{max-width:1140px;margin:0 auto;padding:0 24px}
-.serif{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--oro)}
-.kicker::before{content:"";width:28px;height:1.5px;background:currentColor}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible{outline:3px solid var(--oro-claro);outline-offset:3px}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -10px rgba(31,168,85,.6)}
-.btn-oro{background:var(--oro);color:#fff}
-.btn-linea{border:1.5px solid currentColor}
-.btn svg{width:20px;height:20px;fill:currentColor}
-
-/* Navegación */
-header{position:sticky;top:0;z-index:20;background:rgba(246,243,238,.88);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
-.mono{width:40px;height:40px;border-radius:50%;background:var(--tinta);color:var(--oro-claro);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:600;font-size:15px}
-.marca b{display:block;font-size:16px;line-height:1.1}
-.marca small{display:block;font-size:12px;color:var(--gris)}
-.nav nav{display:flex;align-items:center;gap:28px}
-.nav nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--gris)}
-.nav nav a:hover{color:var(--tinta)}
-.nav nav a.btn{color:#fff}
-.nav .btn{padding:11px 18px;font-size:14px}
-
-/* Portada */
-.portada{padding:56px 0 88px}
-.portada .cont{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-h1{font-size:clamp(40px,5.6vw,68px);line-height:1.04;margin:18px 0 20px;color:var(--tinta)}
-h1 em{font-style:italic;color:var(--oro)}
-.lead{font-size:18.5px;color:var(--gris);max-width:520px;margin:0}
-.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.acciones .btn-linea{color:var(--tinta)}
-.datos{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:36px;padding-top:26px;border-top:1px solid var(--linea);font-size:14px;color:var(--gris)}
-.datos span{display:inline-flex;align-items:center;gap:8px}
-.datos span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--oro)}
-.escena{position:relative;height:560px}
-.telefono{position:absolute;width:272px;padding:10px;border-radius:44px;background:#0a1222;box-shadow:var(--sombra)}
-.telefono img{width:100%;border-radius:35px;aspect-ratio:390/844;object-fit:cover;object-position:top}
-.escena .t1{right:8%;top:0;transform:rotate(3deg)}
-.escena .fondo{position:absolute;inset:60px 0 40px 12%;border-radius:32px;background:linear-gradient(150deg,var(--tinta),var(--tinta-2))}
-.escena .fondo::after{content:"";position:absolute;inset:0;border-radius:32px;background:radial-gradient(circle at 20% 20%,rgba(217,180,95,.28),transparent 55%)}
-.sello{position:absolute;left:0;bottom:56px;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:var(--sombra);max-width:230px}
-.sello small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
-.sello b{display:block;font-family:Fraunces,serif;font-size:19px;color:var(--tinta);margin:4px 0 2px}
-.sello span{font-size:13px;color:var(--gris)}
-
-/* Secciones */
-section{padding:96px 0}
-.encabezado{max-width:640px;margin-bottom:48px}
-h2{font-size:clamp(32px,4.2vw,48px);line-height:1.1;margin:14px 0 14px;color:var(--tinta)}
-.encabezado p{color:var(--gris);font-size:17px;margin:0}
-
-/* Casos */
-.casos{background:var(--blanco)}
-.caso-real{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:28px;overflow:hidden;background:var(--tinta);color:#e9edf4;box-shadow:var(--sombra)}
-.caso-real .visual{background:linear-gradient(160deg,#173a2a,#0e2219);display:grid;place-items:center;padding:44px 24px}
-.caso-real .visual .telefono{position:relative;width:250px}
-.caso-real .texto{padding:52px 52px 48px}
-.etq{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
-.etq-real{background:var(--oro);color:#fff}
-.etq-ej{background:#eef0f4;color:var(--gris)}
-.caso-real h3{font-family:Fraunces,serif;font-weight:600;font-size:36px;line-height:1.1;margin:18px 0 6px;color:#fff}
-.caso-real .giro{color:var(--oro-claro);font-size:15px;margin:0 0 22px}
-.caso-real p{margin:0 0 22px;color:#c9d1de}
-.lista{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}
-.lista li{display:flex;gap:12px;align-items:flex-start}
-.lista li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--oro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/13px no-repeat}
-.caso-real .btn-linea{color:#fff}
-.ejemplos{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
-.ejemplo{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;padding:28px;border-radius:24px;border:1px solid var(--linea);background:var(--papel)}
-.ejemplo .telefono{position:relative;width:170px;padding:7px;border-radius:30px}
-.ejemplo .telefono img{border-radius:24px}
-.ejemplo h3{font-family:Fraunces,serif;font-weight:600;font-size:25px;line-height:1.15;margin:14px 0 8px;color:var(--tinta)}
-.ejemplo p{margin:0 0 16px;color:var(--gris);font-size:15px}
-.enlace{font-weight:600;font-size:15px;color:var(--tinta);text-decoration:none;border-bottom:1.5px solid var(--oro);padding-bottom:2px}
-.nota{font-size:13px;color:var(--gris);margin-top:18px}
-
-/* Precios */
-.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.plan{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:34px 30px;display:flex;flex-direction:column}
-.plan.destacado{background:var(--tinta);color:#e9edf4;border-color:var(--tinta);box-shadow:var(--sombra)}
-.plan .nombre{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
-.plan.destacado .nombre{color:var(--oro-claro)}
-.plan h3{font-family:Fraunces,serif;font-weight:600;font-size:26px;margin:10px 0 18px;color:var(--tinta)}
-.plan.destacado h3{color:#fff}
-.monto{font-family:Fraunces,serif;font-size:52px;font-weight:600;line-height:1;color:var(--tinta)}
-.plan.destacado .monto{color:#fff}
-.monto small{font-family:Inter,sans-serif;font-size:15px;font-weight:500;color:var(--gris)}
-.plan.destacado .monto small,.plan.destacado .det{color:#aab5c7}
-.det{font-size:13.5px;color:var(--gris);margin:10px 0 24px;min-height:42px}
-.plan ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:11px;font-size:15px}
-.plan li{display:flex;gap:10px}
-.plan li::before{content:"✓";color:var(--oro);font-weight:700}
-.plan.destacado li::before{color:var(--oro-claro)}
-.plan .btn{margin-top:auto}
-.plan .btn-linea{color:var(--tinta)}
-.plan.destacado .btn-oro{background:var(--oro-claro);color:var(--tinta)}
-.adicional{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.adicional div{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.adicional b{display:block;color:var(--tinta)}
-.adicional span{font-size:14px;color:var(--gris)}
-.adicional strong{font-family:Fraunces,serif;font-size:24px;color:var(--tinta);white-space:nowrap}
-
-/* Contacto */
-.contacto{background:var(--tinta);color:#e9edf4}
-.contacto .cont{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.contacto h2{color:#fff}
-.contacto p{color:#aab5c7;font-size:17px;margin:0 0 30px}
-.canales{display:grid;gap:14px}
-.canal{display:flex;align-items:center;gap:16px;padding:18px 22px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);text-decoration:none;transition:background .15s ease}
-.canal:hover{background:rgba(255,255,255,.1)}
-.canal .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
-.canal .ic svg{width:22px;height:22px;fill:#fff}
-.canal small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8e9bb1}
-.canal b{display:block;font-size:17px;color:#fff}
-footer{background:#08142a;color:#7f8ba0;font-size:13.5px;padding:26px 0}
-footer .cont{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.flotante{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.35)}
-.flotante svg{width:30px;height:30px;fill:#fff}
-
-@media (max-width:980px){
-  .portada .cont,.contacto .cont{grid-template-columns:1fr;gap:40px}
-  .escena{height:500px;max-width:460px;margin:0 auto;width:100%}
-  .caso-real{grid-template-columns:1fr}
-  .caso-real .texto{padding:36px 28px}
-  .ejemplos,.planes,.adicional{grid-template-columns:1fr}
-}
-@media (max-width:640px){
-  .nav nav a:not(.btn){display:none}
-  .portada{padding:28px 0 64px}
-  section{padding:72px 0}
-  .escena{height:450px}
-  .escena .t1{width:230px;right:4%}
-  .sello{bottom:28px}
-  .ejemplo{grid-template-columns:110px 1fr;gap:18px;padding:20px}
-  .ejemplo .telefono{width:110px;border-radius:22px;padding:5px}
-  .ejemplo .telefono img{border-radius:18px}
-  .ejemplo h3{font-size:21px}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+[hidden]{display:none!important}
+body{margin:0;background:#f5f6f8}
+a{color:#1c66e1}a:hover{color:#1552b8}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(28,102,225,.5)}100%{box-shadow:0 0 0 14px rgba(28,102,225,0)}}
+.rv{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.fl{animation:floaty 6s ease-in-out infinite}
+.dot{animation:pulse 1.8s ease-out infinite}
+.lift{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.lift:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(1,33,75,.35)}
+.btn{transition:background .2s,transform .2s}.btn:hover{transform:translateY(-2px)}
+.dots{background-image:radial-gradient(#1c66e1 1.6px,transparent 1.6px);background-size:24px 24px}
+.qa{transition:background .2s}.qa:hover{background:#eef2f8}
+@media (max-width:820px){.navl{display:none!important}.hide-s{display:none!important}}
+@media (prefers-reduced-motion:reduce){.rv,.fl,.dot{animation:none}.lift:hover,.btn:hover{transform:none}}
+@keyframes nipRise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes nipFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(-2deg)}}
+@keyframes nipPing{0%{box-shadow:0 0 0 0 rgba(91,142,240,.55)}100%{box-shadow:0 0 0 14px rgba(91,142,240,0)}}
+@keyframes nipScreen{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.nip-rv{animation:nipRise .9s cubic-bezier(.2,.7,.2,1) both}
+.nip-fl{animation:nipFloat 7s ease-in-out infinite}
+.nip-ping{animation:nipPing 1.8s ease-out infinite}
+.nip-scr{animation:nipScreen .5s cubic-bezier(.2,.7,.2,1) both}
+.nip-btn{transition:transform .2s,background .2s}.nip-btn:hover{transform:translateY(-2px)}
+.nip-dots{background-image:radial-gradient(#1c66e1 1.6px,transparent 1.6px);background-size:22px 22px}
+@media (max-width:640px){.nip-chip{display:none!important}}
+@media (prefers-reduced-motion:reduce){.nip-rv,.nip-fl,.nip-ping,.nip-scr{animation:none}}
 </style>
 </head>
 <body>
+<div style="font-family: Lato, 'Helvetica Neue', Arial, sans-serif; color: #01214b; background: #f5f6f8; min-height: 100vh">
 
-<header>
-  <div class="cont nav">
-    <a class="marca" href="#inicio" aria-label="Negocio Inteligente Puebla, inicio">
-      <span class="mono">NI</span>
-      <span><b>Negocio Inteligente</b><small>Páginas web y redes · Puebla</small></span>
-    </a>
-    <nav aria-label="Principal">
-      <a href="#casos">Casos</a>
-      <a href="#precios">Precios</a>
-      <a href="#contacto">Contacto</a>
-      <a class="btn btn-wa" href="https://wa.me/522229549368?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Cotizar</a>
-    </nav>
-  </div>
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(3,24,52,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #1d3a66">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #ffffff">
+<span style="width: 34px; height: 34px; border-radius: 8px; background: #1c66e1; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"></path><path d="M5 10v9h14v-9"></path><path d="M10 19v-5h4v5"></path></svg></span>
+<span style="font-family: Inter, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.04em">Negocio Inteligente <span style="color: #5b8ef0">Puebla</span></span>
+</a>
+<div class="navl" style="display: flex; gap: 28px; font-family: Inter, sans-serif; font-size: 15px; font-weight: 500">
+<a href="#servicios" style="color: #a9b6cc; text-decoration: none">Servicios</a>
+<a href="#proceso" style="color: #a9b6cc; text-decoration: none">Cómo trabajamos</a>
+<a href="#planes" style="color: #a9b6cc; text-decoration: none">Planes</a>
+<a href="#clientes" style="color: #a9b6cc; text-decoration: none">Clientes</a>
+<a href="#preguntas" style="color: #a9b6cc; text-decoration: none">Preguntas</a>
+</div>
+<a class="btn" href="https://wa.me/522229549368" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 6px; background: #1c66e1; color: #ffffff; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px">Solicite información</a>
+</nav>
 </header>
 
-<main>
-<section class="portada" id="inicio">
-  <div class="cont">
-    <div>
-      <span class="kicker">Páginas web y redes · Puebla</span>
-      <h1 class="serif">Que tus clientes te <em>encuentren</em> y te escriban.</h1>
-      <p class="lead">Diseño páginas web profesionales y manejo redes sociales para negocios locales. Tu menú o catálogo, tus precios, tu horario y un botón directo a tu WhatsApp, en un solo enlace.</p>
-      <div class="acciones">
-        <a class="btn btn-wa" href="https://wa.me/522229549368?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
-          Cotizar por WhatsApp
-        </a>
-        <a class="btn btn-linea" href="#casos">Ver casos</a>
-      </div>
-      <div class="datos">
-        <span>Diseño adaptado a celular</span>
-        <span>Pago 50/50</span>
-        <span>Atención directa por WhatsApp</span>
-      </div>
-    </div>
-    <div class="escena" aria-hidden="true">
-      <div class="fondo"></div>
-      <div class="telefono t1"><img src="img/caso-bajo-el-arbol.jpg" alt="" width="390" height="844"></div>
-      <div class="sello"><small>Caso real</small><b>Bajo el Árbol</b><span>Panadería y café en Xilotzingo</span></div>
-    </div>
-  </div>
+<section id="inicio" style="position: relative; overflow: hidden; background: #031834; color: #ffffff; font-family: Lato, 'Helvetica Neue', Arial, sans-serif">
+<div class="nip-dots" style="position: absolute; top: 48px; right: -10px; width: 240px; height: 180px; opacity: .3" aria-hidden="true"></div>
+<div style="position: absolute; right: 8%; top: 14%; width: 520px; height: 520px; border-radius: 999px; background: #0b2a55; opacity: .7" aria-hidden="true"></div>
+<div style="position: absolute; left: -140px; bottom: -180px; width: 440px; height: 440px; border: 2px solid #1c66e1; border-radius: 56px; transform: rotate(18deg); opacity: .35" aria-hidden="true"></div>
+
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) 24px clamp(64px, 9vw, 112px); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(48px, 6vw, 72px)">
+
+<div style="flex: 1 1 500px; min-width: 0">
+<p class="nip-rv" style="margin: 0; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid #1d3a66; border-radius: 999px; font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; color: #a9b6cc"><span class="nip-ping" style="width: 8px; height: 8px; border-radius: 999px; background: #5b8ef0"></span>Para negocios locales de Puebla</p>
+<h1 class="nip-rv" style="animation-delay: .08s; margin: 24px 0 0; font-family: Inter, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 60px); line-height: .98; letter-spacing: -0.045em">Que lo encuentren.<br>Que le escriban.<br><span style="color: #5b8ef0">Que le compren.</span></h1>
+<p class="nip-rv" style="animation-delay: .18s; margin: 28px 0 0; max-width: 520px; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.55; color: #c4cee0">Su página web, su ficha de Google y su WhatsApp Business listos y funcionando, <strong style="color: #ffffff">desde $450 al mes</strong>. Usted atiende a sus clientes; nosotros nos encargamos de toda la parte técnica.</p>
+<div class="nip-rv" style="animation-delay: .28s; margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="nip-btn" href="https://wa.me/522229549368?text=Hola%2C%20quiero%20una%20muestra%20de%20p%C3%A1gina%20web%20para%20mi%20negocio" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 6px; background: #1c66e1; color: #ffffff; text-decoration: none; font-family: Inter, sans-serif; font-weight: 700; font-size: 17px; box-shadow: 0 16px 32px -16px rgba(28,102,225,.9)">Quiero mi muestra sin costo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="nip-btn" href="#planes" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 26px; border-radius: 6px; border: 1px solid #2c4c7c; color: #ffffff; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px">Ver planes y precios</a>
+</div>
+<div class="nip-rv" style="animation-delay: .38s; margin-top: 32px; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; color: #a9b6cc">
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Sin saber de tecnología</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Muestra sin compromiso</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Atención personal</span>
+</div>
+<div class="nip-rv" style="animation-delay: .46s; margin-top: 28px; padding-top: 24px; border-top: 1px solid #1d3a66; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<span style="font-size: 14px; color: #a9b6cc">Ya confían en nosotros:</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: #0b2a55; border: 1px solid #1d3a66; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600">Bajo el Árbol</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: #0b2a55; border: 1px solid #1d3a66; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600">Tlecuilli</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: #0b2a55; border: 1px solid #1d3a66; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600">Denci Consultorio Dental</span>
+</div>
+</div>
+
+<div class="nip-rv" style="animation-delay: .2s; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 24px">
+<div style="position: relative">
+<div class="nip-fl" style="width: 280px; height: 560px; box-sizing: border-box; padding: 12px; border-radius: 44px; background: #0b2a55; border: 1px solid #2c4c7c; box-shadow: 0 50px 90px -30px rgba(0,0,0,.75)">
+<div style="width: 100%; height: 100%; border-radius: 34px; background: #f5f6f8; overflow: hidden; display: flex; flex-direction: column; color: #01214b">
+<div style="display: flex; justify-content: center; padding: 10px 0 6px"><span style="width: 90px; height: 22px; border-radius: 999px; background: #0b2a55"></span></div>
+
+<div class="hero-step" data-step="0" style="flex: 1; display: flex; flex-direction: column">
+<div class="nip-scr" style="flex: 1; padding: 10px 14px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: #ffffff; border: 1px solid #dde2ea; font-size: 13px; color: #4a5a73"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#4a5a73" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>negocio cerca de mí</div>
+<div style="height: 120px; border-radius: 12px; background: #dde6f3; position: relative; overflow: hidden">
+<div style="position: absolute; inset: 0; background-image: linear-gradient(#c9d6ea 1px, transparent 1px), linear-gradient(90deg, #c9d6ea 1px, transparent 1px); background-size: 28px 28px"></div>
+<svg style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -70%)" width="34" height="34" viewBox="0 0 24 24" fill="#1c66e1" stroke="#ffffff" stroke-width="1.5" aria-hidden="true"><path d="M12 22s-7-6.2-7-11.5A7 7 0 0 1 19 10.5C19 15.8 12 22 12 22z"></path><circle cx="12" cy="10.5" r="2.5" fill="#ffffff"></circle></svg>
+</div>
+<div style="padding: 14px; border-radius: 12px; background: #ffffff; border: 1px solid #dde2ea; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 700; font-size: 16px">Su Negocio</p>
+<p style="margin: 0; font-size: 12px; color: #4a5a73">Abierto ahora · Puebla, Pue.</p>
+<div style="margin-top: 8px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; text-align: center">
+<span style="padding: 8px 0; border-radius: 999px; background: #1c66e1; color: #ffffff">Llamar</span>
+<span style="padding: 8px 0; border-radius: 999px; background: #e8effc; color: #1c66e1">Cómo llegar</span>
+<span style="padding: 8px 0; border-radius: 999px; background: #e8effc; color: #1c66e1">Sitio web</span>
+</div>
+</div>
+<span style="width: 70%; height: 10px; border-radius: 4px; background: #dde2ea"></span>
+<span style="width: 50%; height: 10px; border-radius: 4px; background: #dde2ea"></span>
+</div>
+</div>
+
+<div class="hero-step" data-step="1" style="flex: 1; display: flex; flex-direction: column" hidden>
+<div class="nip-scr" style="flex: 1; display: flex; flex-direction: column">
+<div style="padding: 8px 14px; font-size: 11px; color: #4a5a73; text-align: center">su-negocio.com.mx</div>
+<div style="margin: 0 12px; height: 170px; border-radius: 14px; background: #031834; padding: 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; color: #ffffff">
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 800; font-size: 22px; line-height: 1; letter-spacing: -0.04em">Bienvenido a<br>Su Negocio</p>
+<p style="margin: 0; font-size: 11px; color: #a9b6cc">Horarios, ubicación y servicios</p>
+</div>
+<div style="padding: 14px 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<span style="height: 70px; border-radius: 10px; background: #e4e9f1"></span><span style="height: 70px; border-radius: 10px; background: #e4e9f1"></span>
+<span style="height: 70px; border-radius: 10px; background: #e4e9f1"></span><span style="height: 70px; border-radius: 10px; background: #e4e9f1"></span>
+</div>
+<div style="margin: auto 12px 16px; padding: 13px; border-radius: 10px; background: #1c66e1; color: #ffffff; text-align: center; font-family: Inter, sans-serif; font-weight: 700; font-size: 13px">Escríbanos por WhatsApp</div>
+</div>
+</div>
+
+<div class="hero-step" data-step="2" style="flex: 1; display: flex; flex-direction: column" hidden>
+<div class="nip-scr" style="flex: 1; display: flex; flex-direction: column; background: #e9edf2">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #ffffff; border-bottom: 1px solid #dde2ea">
+<span style="width: 32px; height: 32px; border-radius: 999px; background: #031834"></span>
+<span style="display: flex; flex-direction: column"><span style="font-family: Inter, sans-serif; font-weight: 700; font-size: 13px">Su Negocio</span><span style="font-size: 10px; color: #4a5a73">Cuenta de empresa</span></span>
+</div>
+<div style="flex: 1; padding: 14px 12px; display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; line-height: 1.4">
+<span style="align-self: flex-end; max-width: 78%; padding: 9px 12px; border-radius: 12px 12px 2px 12px; background: #d6e4fb">Hola, vi su página. ¿Tienen disponible para hoy?</span>
+<span style="align-self: flex-start; max-width: 82%; padding: 9px 12px; border-radius: 12px 12px 12px 2px; background: #ffffff">¡Hola! Gracias por escribirnos. Con gusto le ayudamos, aquí está nuestro catálogo:</span>
+<span style="align-self: flex-start; width: 66%; height: 64px; border-radius: 10px; background: #ffffff; border: 1px solid #dde2ea"></span>
+<span style="align-self: flex-end; max-width: 60%; padding: 9px 12px; border-radius: 12px 12px 2px 12px; background: #d6e4fb">¡Perfecto, voy para allá!</span>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+<div class="nip-chip" style="position: absolute; left: -96px; top: 92px; display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: #ffffff; color: #01214b; box-shadow: 0 20px 40px -18px rgba(0,0,0,.6); font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>En Google Maps</div>
+<div class="nip-chip" style="position: absolute; right: -88px; bottom: 110px; display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: #1c66e1; color: #ffffff; box-shadow: 0 20px 40px -18px rgba(0,0,0,.6); font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"></path></svg>Nuevo mensaje</div>
+</div>
+
+<div role="group" aria-label="Recorrido de su cliente" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 5px; border-radius: 999px; background: #0b2a55; border: 1px solid #1d3a66">
+<button type="button" data-go="0" aria-pressed="true" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; cursor: pointer; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; background: #1c66e1; color: #ffffff; transition: background .3s, color .3s">1 · Lo encuentran</button>
+<button type="button" data-go="1" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; cursor: pointer; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; background: transparent; color: #a9b6cc; transition: background .3s, color .3s">2 · Lo visitan</button>
+<button type="button" data-go="2" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; cursor: pointer; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; background: transparent; color: #a9b6cc; transition: background .3s, color .3s">3 · Le escriben</button>
+</div>
+</div>
+
+</div>
 </section>
 
-<section class="casos" id="casos">
-  <div class="cont">
-    <div class="encabezado">
-      <span class="kicker">Casos</span>
-      <h2 class="serif">Un cliente real y dos ejemplos de lo que puedo hacer por ti</h2>
-      <p>Cada página se diseña para el giro del negocio: lo que tu cliente necesita ver para decidirse y escribirte.</p>
-    </div>
-
-    <article class="caso-real">
-      <div class="visual">
-        <div class="telefono"><img src="img/caso-bajo-el-arbol.jpg" alt="Página web de Bajo el Árbol vista en un celular" width="390" height="844"></div>
-      </div>
-      <div class="texto">
-        <span class="etq etq-real">Caso real · Cliente</span>
-        <h3>Bajo el Árbol</h3>
-        <p class="giro">Panadería, café y desayunos · Infonavit San José Xilotzingo, Puebla</p>
-        <p>Un negocio con productos de calidad que necesitaba darse a conocer en su colonia. Le diseñé su página y llevo su publicidad en redes sociales.</p>
-        <ul class="lista">
-          <li>Página web con la carta completa de desayunos, bebidas y pan</li>
-          <li>Pedidos armados desde la página y enviados por WhatsApp</li>
-          <li>Horario, ubicación y opiniones de Google a la vista</li>
-          <li>Contenido y publicidad en redes sociales</li>
-        </ul>
-        <a class="btn btn-linea" href="https://splua1312-blip.github.io/bajo-el-arbol/" target="_blank" rel="noopener">Ver la página en vivo</a>
-      </div>
-    </article>
-
-    <div class="ejemplos">
-      <article class="ejemplo">
-        <div class="telefono"><img src="img/caso-boutique.jpg" alt="Página de ejemplo de una boutique vista en un celular" width="390" height="844"></div>
-        <div>
-          <span class="etq etq-ej">Ejemplo</span>
-          <h3>Boutique de ropa</h3>
-          <p>Colección con precios, cómo apartar por WhatsApp, horario y ubicación.</p>
-          <a class="enlace" href="ejemplos/boutique/" target="_blank" rel="noopener">Ver ejemplo →</a>
-        </div>
-      </article>
-      <article class="ejemplo">
-        <div class="telefono"><img src="img/caso-comida-nocturna.jpg" alt="Página de ejemplo de un puesto de comida nocturno vista en un celular" width="390" height="844"></div>
-        <div>
-          <span class="etq etq-ej">Ejemplo</span>
-          <h3>Comida de noche</h3>
-          <p>Menú con precios, aviso de “Abierto ahora” y pedidos para recoger por WhatsApp.</p>
-          <a class="enlace" href="ejemplos/comida-nocturna/" target="_blank" rel="noopener">Ver ejemplo →</a>
-        </div>
-      </article>
-    </div>
-    <p class="nota">Los ejemplos son negocios ficticios creados como muestra, con precios de ejemplo.</p>
-  </div>
+<section style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 40px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; color: #1c66e1">El problema</p>
+<h2 style="margin: 12px 0 0; max-width: 760px; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1.08">Hoy, antes de visitar un negocio, la gente lo busca en su celular.</h2>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div class="lift" style="padding: 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -0.04em; color: #1c66e1">01</p>
+<h3 style="margin: 16px 0 8px; font-size: 22px; font-weight: 700">Si no aparece, no existe</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4a5a73">Un cliente que no encuentra su horario, su ubicación o su teléfono se va con el negocio que sí aparece.</p>
+</div>
+<div class="lift" style="padding: 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -0.04em; color: #1c66e1">02</p>
+<h3 style="margin: 16px 0 8px; font-size: 22px; font-weight: 700">Sin tiempo para la tecnología</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4a5a73">Atender el negocio ya ocupa todo el día. Aprender a hacer una página web no debería ser su trabajo.</p>
+</div>
+<div class="lift" style="padding: 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -0.04em; color: #1c66e1">03</p>
+<h3 style="margin: 16px 0 8px; font-size: 22px; font-weight: 700">Redes sin constancia</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4a5a73">Publicar de vez en cuando no atrae clientes. Se necesita un plan, buenas imágenes y continuidad.</p>
+</div>
+</div>
 </section>
 
-<section id="precios">
-  <div class="cont">
-    <div class="encabezado">
-      <span class="kicker">Precios</span>
-      <h2 class="serif">Precios claros, sin letras chiquitas</h2>
-      <p>Precios en pesos mexicanos. Antes de empezar te muestro una propuesta de cómo quedaría tu página.</p>
-    </div>
-    <div class="planes">
-      <div class="plan">
-        <span class="nombre">Pago único</span>
-        <h3>Plan Único</h3>
-        <div class="monto">$900</div>
-        <div class="det">Precio de lanzamiento para los primeros 3 negocios. Precio regular: $2,500.</div>
-        <ul>
-          <li>Página de una sección, adaptada a celular</li>
-          <li>Menú o servicios con precios</li>
-          <li>Horario, mapa y botón de WhatsApp</li>
-          <li>Publicada en internet + 1 ronda de cambios</li>
-          <li>Pago 50/50: mitad al iniciar y mitad al entregar</li>
-        </ul>
-        <a class="btn btn-linea" href="https://wa.me/522229549368?text=Hola%2C%20me%20interesa%20el%20Plan%20%C3%9Anico" target="_blank" rel="noopener">Quiero este plan</a>
-      </div>
-      <div class="plan destacado">
-        <span class="nombre">Sin pago inicial</span>
-        <h3>Plan Mensual</h3>
-        <div class="monto">$450 <small>al mes</small></div>
-        <div class="det">Plazo mínimo de 6 meses. Sin pago inicial.</div>
-        <ul>
-          <li>Todo lo del Plan Único</li>
-          <li>Actualización mensual de promociones, horarios y fotos (hasta 2 cambios al mes)</li>
-          <li>Soporte por WhatsApp</li>
-        </ul>
-        <a class="btn btn-oro" href="https://wa.me/522229549368?text=Hola%2C%20me%20interesa%20el%20Plan%20Mensual%20de%20%24450%20al%20mes" target="_blank" rel="noopener">Quiero este plan</a>
-      </div>
-      <div class="plan">
-        <span class="nombre">Mensual</span>
-        <h3>Redes sociales</h3>
-        <div class="monto">$1,800 <small>al mes</small></div>
-        <div class="det">No incluye el presupuesto de anuncios pagados en Meta; ese lo pone el negocio.</div>
-        <ul>
-          <li>Diseño de publicaciones y carruseles</li>
-          <li>Estilo constante para tu marca</li>
-          <li>Instagram, Facebook y TikTok</li>
-        </ul>
-        <a class="btn btn-linea" href="https://wa.me/522229549368?text=Hola%2C%20me%20interesa%20el%20manejo%20de%20mis%20redes" target="_blank" rel="noopener">Quiero este plan</a>
-      </div>
-    </div>
-    <div class="adicional">
-      <div><span><b>Ficha de Google Maps mejorada</b><span>Fotos, horario y descripción · $500 si contratas página o redes</span></span><strong>$800</strong></div>
-      <div><span><b>Dominio propio</b><span>Ej. tunegocio.com · costo anual del registro</span></span><strong style="font-size:16px;font-family:Inter,sans-serif">Lo paga el negocio</strong></div>
-    </div>
-  </div>
+<section id="servicios" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="flex: 1 1 480px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; color: #1c66e1">Servicios</p>
+<h2 style="margin: 12px 0 0; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1.08">Todo lo que su negocio necesita para verse en internet</h2>
+</div>
+<p style="flex: 1 1 320px; margin: 0; font-size: 17px; line-height: 1.55; color: #4a5a73">Elija un servicio o combínelos. Le explicamos cada paso en lenguaje claro, sin tecnicismos.</p>
+</div>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<div class="lift" style="padding: 32px; background: #031834; color: #ffffff; border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
+<h3 style="margin: 6px 0 0; font-size: 22px; font-weight: 700">Página web profesional</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #a9b6cc">Diseño a la medida, adaptada a celular, con botón directo a WhatsApp, mapa y horarios.</p>
+</div>
+<div class="lift" style="padding: 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+<h3 style="margin: 6px 0 0; font-size: 22px; font-weight: 700">Alta en Google Maps</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Registramos su ficha para que lo encuentren al buscar «cerca de mí», también si solo abre de noche.</p>
+</div>
+<div class="lift" style="padding: 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11v2a1 1 0 0 0 1 1h2l5 4V6L7 10H5a1 1 0 0 0-1 1z"></path><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"></path></svg>
+<h3 style="margin: 6px 0 0; font-size: 22px; font-weight: 700">Publicidad en redes</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Publicaciones constantes en Facebook, Instagram y TikTok con su estilo y sus promociones.</p>
+</div>
+<div class="lift" style="padding: 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"></path><rect x="7" y="7" width="10" height="10" rx="2"></rect><path d="M10 10h4v4h-4z"></path></svg>
+<h3 style="margin: 6px 0 0; font-size: 22px; font-weight: 700">Soluciones con IA</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Respuestas automáticas, contenido y herramientas que le ahorran tiempo en el día a día.</p>
+</div>
+</div>
 </section>
 
-<section class="contacto" id="contacto">
-  <div class="cont">
-    <div>
-      <span class="kicker">Contacto</span>
-      <h2 class="serif">¿Platicamos de tu negocio?</h2>
-      <p>Escríbeme y te muestro cómo podría quedar tu página, sin compromiso.</p>
-      <a class="btn btn-wa" href="https://wa.me/522229549368?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-    </div>
-    <div class="canales">
-      <a class="canal" href="tel:+522229549368">
-        <span class="ic" style="background:#2b3d5c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span>
-        <span><small>Teléfono</small><b>222 954 9368</b></span>
-      </a>
-      <a class="canal" href="https://wa.me/522229549368" target="_blank" rel="noopener">
-        <span class="ic" style="background:var(--wa)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></span>
-        <span><small>WhatsApp</small><b>222 954 9368</b></span>
-      </a>
-      <a class="canal" href="https://www.instagram.com/santiagocortes.web/" target="_blank" rel="noopener">
-        <span class="ic" style="background:linear-gradient(135deg,#f9a03f,#e1306c 50%,#833ab4)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1 6.4 2.2 5 2.5 3.8 3.7S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.1-8zm-2 9.9a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.4 16.6 4.5 13.6 4.5 12s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.8-1.8C8 3.8 11 3.9 12 3.9s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.9s.1 4.6-.4 5.9z"/></svg></span>
-        <span><small>Instagram</small><b>@santiagocortes.web</b></span>
-      </a>
-    </div>
-  </div>
+<section id="proceso" style="background: #ffffff; border-top: 1px solid #dde2ea; border-bottom: 1px solid #dde2ea">
+<div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; color: #1c66e1">Cómo trabajamos</p>
+<h2 style="margin: 12px 0 0; max-width: 720px; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1.08">Su página lista en cuatro pasos, sin complicaciones</h2>
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<div style="border-top: 3px solid #1c66e1; padding-top: 24px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #4a5a73">Paso 1</p>
+<h3 style="margin: 8px 0 10px; font-size: 22px; font-weight: 700">Una plática inicial</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Conversamos sobre su negocio, sus clientes y lo que quiere lograr.</p>
+</div>
+<div style="border-top: 3px solid #dde2ea; padding-top: 24px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #4a5a73">Paso 2</p>
+<h3 style="margin: 8px 0 10px; font-size: 22px; font-weight: 700">Usted aporta lo básico</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Fotos, logotipo, horarios y datos de contacto. Si le falta algo, le ayudamos.</p>
+</div>
+<div style="border-top: 3px solid #dde2ea; padding-top: 24px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #4a5a73">Paso 3</p>
+<h3 style="margin: 8px 0 10px; font-size: 22px; font-weight: 700">Le mostramos una muestra</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Revisa el diseño, pide ajustes y lo aprueba antes de publicarlo.</p>
+</div>
+<div style="border-top: 3px solid #dde2ea; padding-top: 24px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #4a5a73">Paso 4</p>
+<h3 style="margin: 8px 0 10px; font-size: 22px; font-weight: 700">Publicamos y damos seguimiento</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Su página queda en línea y seguimos a su lado para cambios y dudas.</p>
+</div>
+</div>
+</div>
 </section>
-</main>
 
-<footer>
-  <div class="cont"><span>© 2026 Negocio Inteligente Puebla · Puebla, México</span><span>WhatsApp 222 954 9368 · @santiagocortes.web</span></div>
+<section id="planes" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px">
+<div style="text-align: center">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; color: #1c66e1">Planes</p>
+<h2 style="margin: 12px auto 0; max-width: 680px; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1.08">Precios pensados para negocios locales</h2>
+<p style="margin: 16px auto 0; max-width: 560px; font-size: 17px; line-height: 1.55; color: #4a5a73">Elija el plan que mejor se adapte a su negocio. Todos incluyen la configuración de su WhatsApp Business.</p>
+</div>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-items: stretch">
+
+<div class="lift" style="padding: 36px 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 700">Plan Esencial</h3>
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 700; letter-spacing: -0.04em"><span style="font-size: 52px">$1,800</span><span style="font-size: 18px; color: #4a5a73"> MXN</span></p>
+<p style="margin: -8px 0 0; font-size: 15px; color: #4a5a73">Pago único.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.4">
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Página web</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Ficha de Google</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Configuración de WhatsApp Business</span>
+</div>
+<a class="btn" href="https://wa.me/522229549368?text=Hola%2C%20me%20interesa%20el%20Plan%20Esencial" style="margin-top: auto; display: flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 6px; border: 1px solid #01214b; color: #01214b; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600">Solicitar este plan</a>
+</div>
+
+<div class="lift" style="position: relative; padding: 36px 32px; background: #031834; color: #ffffff; border-radius: 12px; display: flex; flex-direction: column; gap: 18px">
+<span style="position: absolute; top: 20px; right: 20px; padding: 6px 12px; border-radius: 999px; background: #1c66e1; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600">Pagos accesibles</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700">Plan Mensual</h3>
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 700; letter-spacing: -0.04em"><span style="font-size: 52px">$450</span><span style="font-size: 18px; color: #a9b6cc"> MXN /mes</span></p>
+<p style="margin: -8px 0 0; font-size: 15px; color: #a9b6cc">Mínimo 6 meses.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.4">
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Página web</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Ficha de Google</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b8ef0" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Configuración de WhatsApp Business</span>
+</div>
+<a class="btn" href="https://wa.me/522229549368?text=Hola%2C%20me%20interesa%20el%20Plan%20Mensual" style="margin-top: auto; display: flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 6px; background: #1c66e1; color: #ffffff; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600">Solicitar este plan</a>
+</div>
+
+<div class="lift" style="padding: 36px 32px; background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 700">Plan Completo</h3>
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 700; letter-spacing: -0.04em"><span style="font-size: 52px">$2,500</span><span style="font-size: 18px; color: #4a5a73"> MXN</span></p>
+<p style="margin: -8px 0 0; font-size: 15px; color: #4a5a73">Pago en dos exhibiciones.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.4">
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Página web</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Ficha de Google</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Redes sociales</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Configuración de WhatsApp Business</span>
+</div>
+<a class="btn" href="https://wa.me/522229549368?text=Hola%2C%20me%20interesa%20el%20Plan%20Completo" style="margin-top: auto; display: flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 6px; border: 1px solid #01214b; color: #01214b; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600">Solicitar este plan</a>
+</div>
+
+</div>
+</section>
+
+<section id="clientes" style="background: #031834; color: #ffffff">
+<div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="flex: 1 1 480px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; color: #5b8ef0">Clientes</p>
+<h2 style="margin: 12px 0 0; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1.08">Negocios de Puebla que ya confían en nosotros</h2>
+</div>
+<p style="flex: 1 1 320px; margin: 0; font-size: 17px; line-height: 1.55; color: #a9b6cc">Cada proyecto se hace a la medida del negocio: su estilo, sus clientes y lo que necesita comunicar.</p>
+</div>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; color: #01214b">
+<article class="lift" style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div style="width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: #e8edf5; border-bottom: 1px solid #dde2ea"><img src="img/cliente-bajo-el-arbol.jpg" alt="Página web de Bajo el Árbol" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div>
+<div style="flex: 1; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600; color: #4a5a73">Desayunos y bebidas · Puebla</p>
+<h3 style="margin: 0; font-size: 24px; font-weight: 900">Bajo el Árbol</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Página web con su carta completa de desayunos y bebidas, pedidos por WhatsApp, ubicación y horarios, además de publicidad en redes sociales.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; border-radius: 999px; background: #e8effc; color: #1552b8; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">Página web</span><span style="padding: 6px 12px; border-radius: 999px; background: #e8effc; color: #1552b8; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">Redes sociales</span></div>
+<a href="https://splua1312-blip.github.io/bajo-el-arbol/" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #1c66e1; text-decoration: none">Ver su página<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</article>
+<article class="lift" style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div style="width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: #e8edf5; border-bottom: 1px solid #dde2ea"><img src="img/cliente-tlecuilli.jpg" alt="Página web de Tlecuilli" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div>
+<div style="flex: 1; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600; color: #4a5a73">Artesanías de loneta · Puebla</p>
+<h3 style="margin: 0; font-size: 24px; font-weight: 900">Tlecuilli</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Página web con catálogo de productos y parches, armador de pedidos con envío por WhatsApp y publicidad en redes para sus talleres en comunidad.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; border-radius: 999px; background: #e8effc; color: #1552b8; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">Página web</span><span style="padding: 6px 12px; border-radius: 999px; background: #e8effc; color: #1552b8; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">Redes sociales</span></div>
+<a href="https://splua1312-blip.github.io/ejemplos/tlecuilli/" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #1c66e1; text-decoration: none">Ver su página<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</article>
+<article class="lift" style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div style="width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: #e8edf5; border-bottom: 1px solid #dde2ea"><img src="img/cliente-denci.jpg" alt="Página web de Denci Consultorio Dental" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div>
+<div style="flex: 1; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600; color: #4a5a73">Consultorio dental · Puebla</p>
+<h3 style="margin: 0; font-size: 24px; font-weight: 900">Denci Consultorio Dental</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a5a73">Página web con sus servicios, promociones, atención para niños y opiniones de pacientes, con agenda de citas por WhatsApp.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; border-radius: 999px; background: #e8effc; color: #1552b8; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">Página web</span><span style="padding: 6px 12px; border-radius: 999px; background: #e8effc; color: #1552b8; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600">Plan mensual</span></div>
+<a href="https://splua1312-blip.github.io/consultorio-Denci/" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: Inter, sans-serif; font-weight: 600; font-size: 15px; color: #1c66e1; text-decoration: none">Ver su página<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1c66e1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="preguntas" style="max-width: 860px; margin: 0 auto; padding: 104px 24px">
+<p style="margin: 0; text-align: center; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; color: #1c66e1">Preguntas frecuentes</p>
+<h2 style="margin: 12px 0 40px; text-align: center; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1.08">Resolvemos sus dudas</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden">
+<button type="button" class="qa" data-faq="0" aria-expanded="true" style="width: 100%; min-height: 64px; padding: 18px 24px; border: 0; background: transparent; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Lato, sans-serif; font-size: 18px; font-weight: 700; color: #01214b">¿Necesito saber de tecnología?<span style="font-family: Inter, sans-serif; font-size: 24px; color: #1c66e1">−</span></button>
+<div data-ans="0"><p class="rv" style="animation-duration: .4s; margin: 0; padding: 0 24px 22px; font-size: 16px; line-height: 1.55; color: #4a5a73">No. Usted nos cuenta sobre su negocio y nosotros nos encargamos de todo lo técnico: diseño, publicación y mantenimiento.</p></div>
+</div>
+<div style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden">
+<button type="button" class="qa" data-faq="1" aria-expanded="false" style="width: 100%; min-height: 64px; padding: 18px 24px; border: 0; background: transparent; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Lato, sans-serif; font-size: 18px; font-weight: 700; color: #01214b">¿Qué necesito para empezar?<span style="font-family: Inter, sans-serif; font-size: 24px; color: #1c66e1">+</span></button>
+<div data-ans="1" hidden><p class="rv" style="animation-duration: .4s; margin: 0; padding: 0 24px 22px; font-size: 16px; line-height: 1.55; color: #4a5a73">Lo básico: nombre del negocio, fotos, logotipo si lo tiene, horarios, ubicación y datos de contacto.</p></div>
+</div>
+<div style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden">
+<button type="button" class="qa" data-faq="2" aria-expanded="false" style="width: 100%; min-height: 64px; padding: 18px 24px; border: 0; background: transparent; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Lato, sans-serif; font-size: 18px; font-weight: 700; color: #01214b">¿Cuánto tarda en estar lista mi página?<span style="font-family: Inter, sans-serif; font-size: 24px; color: #1c66e1">+</span></button>
+<div data-ans="2" hidden><p class="rv" style="animation-duration: .4s; margin: 0; padding: 0 24px 22px; font-size: 16px; line-height: 1.55; color: #4a5a73">Depende del plan y de qué tan pronto recibamos su información. Al iniciar le damos una fecha de entrega clara y le mostramos avances por WhatsApp.</p></div>
+</div>
+<div style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden">
+<button type="button" class="qa" data-faq="3" aria-expanded="false" style="width: 100%; min-height: 64px; padding: 18px 24px; border: 0; background: transparent; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Lato, sans-serif; font-size: 18px; font-weight: 700; color: #01214b">¿Puedo ver una muestra antes de contratar?<span style="font-family: Inter, sans-serif; font-size: 24px; color: #1c66e1">+</span></button>
+<div data-ans="3" hidden><p class="rv" style="animation-duration: .4s; margin: 0; padding: 0 24px 22px; font-size: 16px; line-height: 1.55; color: #4a5a73">Sí. Le preparamos una muestra sin compromiso para que vea cómo se vería su negocio en internet.</p></div>
+</div>
+<div style="background: #ffffff; border: 1px solid #dde2ea; border-radius: 12px; overflow: hidden">
+<button type="button" class="qa" data-faq="4" aria-expanded="false" style="width: 100%; min-height: 64px; padding: 18px 24px; border: 0; background: transparent; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-family: Lato, sans-serif; font-size: 18px; font-weight: 700; color: #01214b">¿Puedo hacer cambios después?<span style="font-family: Inter, sans-serif; font-size: 24px; color: #1c66e1">+</span></button>
+<div data-ans="4" hidden><p class="rv" style="animation-duration: .4s; margin: 0; padding: 0 24px 22px; font-size: 16px; line-height: 1.55; color: #4a5a73">Sí. Actualizamos precios, horarios, fotos y promociones cuando lo necesite.</p></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 104px">
+<div style="position: relative; overflow: hidden; padding: clamp(40px, 6vw, 72px); border-radius: 12px; background: #1c66e1; color: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div class="dots" style="position: absolute; right: 24px; top: 24px; width: 180px; height: 140px; opacity: .25; background-image: radial-gradient(#ffffff 1.6px, transparent 1.6px)" aria-hidden="true"></div>
+<div style="position: relative; flex: 1 1 460px">
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 700; font-size: clamp(32px, 4.5vw, 52px); line-height: 1; letter-spacing: -0.04em">Su página web, sin complicaciones.</h2>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.55">Escríbanos y le preparamos una muestra de su negocio sin compromiso.</p>
+</div>
+<a class="btn" href="https://wa.me/522229549368" style="position: relative; display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 6px; background: #ffffff; color: #01214b; text-decoration: none; font-family: Inter, sans-serif; font-weight: 700; font-size: 17px">Solicite información · 222 954 9368</a>
+</div>
+</section>
+
+<footer style="background: #031834; color: #a9b6cc">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 14px; line-height: 1.6">
+<div>
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.04em; color: #ffffff">Negocio Inteligente Puebla</p>
+<p style="margin: 6px 0 0">Páginas web, publicidad y soluciones con IA para negocios locales.</p>
+</div>
+<div>
+<p style="margin: 0; color: #ffffff; font-weight: 700">Contacto</p>
+<p style="margin: 6px 0 0">WhatsApp: <a href="https://wa.me/522229549368" style="color: #5b8ef0">222 954 9368</a><br>Puebla, Puebla, México</p>
+</div>
+<p style="margin: 0; align-self: flex-end">© 2026 Negocio Inteligente Puebla</p>
+</div>
 </footer>
 
-<a class="flotante" href="https://wa.me/522229549368?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
-</a>
-
+</div>
+<script>
+(function(){
+  var steps=document.querySelectorAll('.hero-step'), tabs=document.querySelectorAll('[data-go]'), cur=0, manual=false;
+  function show(i){cur=i;steps.forEach(function(s){s.hidden=(+s.dataset.step!==i);});
+    tabs.forEach(function(t){var on=(+t.dataset.go===i);t.setAttribute('aria-pressed',on);t.style.background=on?'#1c66e1':'transparent';t.style.color=on?'#ffffff':'#a9b6cc';});}
+  tabs.forEach(function(t){t.addEventListener('click',function(){manual=true;show(+t.dataset.go);});});
+  setInterval(function(){if(!manual&&!document.hidden)show((cur+1)%3);},3200);
+  document.querySelectorAll('[data-faq]').forEach(function(b){b.addEventListener('click',function(){
+    var n=b.dataset.faq, open=b.getAttribute('aria-expanded')!=='true';
+    document.querySelectorAll('[data-faq]').forEach(function(o){o.setAttribute('aria-expanded','false');o.querySelector('span').textContent='+';});
+    document.querySelectorAll('[data-ans]').forEach(function(a){a.hidden=true;});
+    if(open){b.setAttribute('aria-expanded','true');b.querySelector('span').textContent='\u2212';document.querySelector('[data-ans="'+n+'"]').hidden=false;}
+  });});
+})();
+</script>
 </body>
 </html>
