@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>NIP envío</title></head><body><p id="s">Enviando…</p><script>
+const names=['01_horario_fiestas','02_planes_y_precios','03_navidad','04_whatsapp_business','05_sin_con_pagina','06_muestra_enero'];
+(async()=>{let n=0;for(const k of names){const r=await fetch(k+'.png');const b=await r.blob();const f=new File([b],k+'.png',{type:'image/png'});window.opener.postMessage({__nip:1,name:k,file:f},'*');n++;}
+document.getElementById('s').textContent='Listo: '+n;})().catch(e=>document.getElementById('s').textContent='Error '+e);
+</script></body></html>
